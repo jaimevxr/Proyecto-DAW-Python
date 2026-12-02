@@ -32,7 +32,7 @@ def menu_busqueda():
     print("7. Volver al menu Global")
 
 def menuModificar():
-    """Menu de busqueda"""
+    """Menu de modificacion"""
     print("================================")
     print("       Menu de Modificar        ")
     print("================================")
